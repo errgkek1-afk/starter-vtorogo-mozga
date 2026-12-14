@@ -44,6 +44,11 @@ def najti_mozg():
 
 
 def chitat(put):
+    root = os.path.realpath(".")
+    real = os.path.realpath(put)
+    if not real.startswith(root + os.sep) or not os.path.isfile(put):
+        problemy.append(f"Недоступный файл или путь вне проекта: {put}")
+        return ""
     with open(put, encoding="utf-8", errors="replace") as f:
         return f.read()
 
@@ -65,10 +70,12 @@ print(f"Второй мозг: {imya_mozga}, {len(stroki)} строк")
 
 # --- 1. один второй мозг ---
 razdel("1. Один второй мозг")
-if os.path.exists("CLAUDE.md") and os.path.exists("AGENTS.md"):
+if os.path.islink("CLAUDE.md") and not os.path.isfile("CLAUDE.md"):
+    problemy.append("Битая ссылка CLAUDE.md")
+elif os.path.exists("CLAUDE.md") and os.path.exists("AGENTS.md"):
     if os.path.islink("CLAUDE.md"):
         cel = os.readlink("CLAUDE.md")
-        ok = os.path.basename(cel) == "AGENTS.md"
+        ok = os.path.realpath("CLAUDE.md") == os.path.abspath("AGENTS.md")
         print(f"  {'ok  ' if ok else 'НЕТ '} CLAUDE.md - ссылка на {cel}")
         if not ok:
             problemy.append(f"CLAUDE.md ссылается на {cel}, а не на AGENTS.md")
@@ -126,7 +133,7 @@ dubli = 0
 for n, nomera in svoi.items():
     if len(nomera) > 1:
         dubli += 1
-        print(f"  ДУБЛЬ внутри файла, строки {nomera}: {n[:70]}")
+        print(f"  ДУБЛЬ внутри файла, строки {nomera}")
         problemy.append(f"одна и та же строка повторяется в {imya_mozga}, строки {nomera}")
 if os.path.isdir("rules"):
     for imya in sorted(os.listdir("rules")):
@@ -136,7 +143,7 @@ if os.path.isdir("rules"):
             n = normalno(stroka)
             if n in svoi:
                 dubli += 1
-                print(f"  ДУБЛЬ с rules/{imya}: {n[:70]}")
+                print(f"  ДУБЛЬ с rules/{imya}")
                 problemy.append(f"строка расписана и во втором мозге, и в rules/{imya} - оставь в одном месте, во втором мозге адрес")
 if not dubli:
     print("  дублей нет")
@@ -189,11 +196,11 @@ if os.path.isdir(PRAVKI):
     print(f"  {'ok  ' if shablon else 'НЕТ '} {PRAVKI}/TEMPLATE.md")
     if not shablon:
         problemy.append(f"в {PRAVKI}/ нет шаблона TEMPLATE.md - агент не знает, как записать правку")
-    vedyot = PRAVKI in tekst
+    vedyot = PRAVKI + "/" in tekst
     print(f"  {'ok  ' if vedyot else 'НЕТ '} второй мозг ведёт в {PRAVKI}/")
     if not vedyot:
         problemy.append(f"папка {PRAVKI}/ есть, а второй мозг на неё не ведёт - правки лежат мёртвым грузом: строка в «Всегда» и в таблице отделов")
-    velit = f"{PRAVKI}/TEMPLATE.md" in tekst
+    velit = any(f"{PRAVKI}/TEMPLATE.md" in line and re.search(r"запис|фиксир|сохран", line.lower()) for line in stroki)
     print(f"  {'ok  ' if velit else 'НЕТ '} второй мозг велит записывать правку по {PRAVKI}/TEMPLATE.md")
     if vedyot and not velit:
         problemy.append(f"во втором мозге нет строки «Всегда» про запись правки по {PRAVKI}/TEMPLATE.md - агент знает папку, но правки туда не пишет")

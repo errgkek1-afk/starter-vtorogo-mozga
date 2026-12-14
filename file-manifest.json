@@ -1,6 +1,6 @@
 {
   "name": "starter-vtorogo-mozga",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "files": {
     "GIFT-LICENSE.md": {
       "bytes": 737,
@@ -12,23 +12,27 @@
     },
     "LICENSE.txt": {
       "bytes": 746,
-      "sha256": "2abed493adefca8774e6603aed4db0f1f9908a28e1b245bdc0e185cc0155af4d"
+      "sha256": "f1004d59b9bb7ffc2b745850cefc64c72987aa38981867bd24d5b57e06687c63"
     },
     "README.md": {
-      "bytes": 3051,
-      "sha256": "a412185bdd6f03a188eb9ebbab29d9f80d0f0ba463d35486a1bb184ff3ed30d0"
+      "bytes": 3830,
+      "sha256": "c499783b7f2ac604f4d670243fddc2191a6458887a76b5ce92ac23c4013759e4"
     },
     "SKILL.md": {
-      "bytes": 29910,
-      "sha256": "d81cc60225794f4bc44c9ddc2180ab351095ff1bd5f752d6f036a636570e1491"
+      "bytes": 31882,
+      "sha256": "67ebfe5f220181bfa4e46881867a80b8f24e33097c18cee78c3bc0c3d5043dd4"
     },
     "install-prompt.txt": {
-      "bytes": 2230,
-      "sha256": "33c850ff2b3ae801dbb3a05a1b52b43b6a28c8352bb79146806c81a24e47f420"
+      "bytes": 1389,
+      "sha256": "a8ac773538d909ce2cc9a70fd01a4cd10412d1143fae85bfdbe66b1def969150"
+    },
+    "install.py": {
+      "bytes": 4805,
+      "sha256": "23af54c19460b356b0f93f908582a42e2233c2c56769d6b44989f6dc3e3f95a4"
     },
     "package-status.json": {
       "bytes": 1581,
-      "sha256": "ce17e7609af90d20ea3613caf279db05458b3a8d4f60d2356f100e3b8f56c4b6"
+      "sha256": "927bac48870ef0379c3b37b1476789e616a6e5ede08b69e11911a586aee24fc3"
     },
     "prompts/pohudenie.md": {
       "bytes": 1327,
@@ -63,8 +67,8 @@
       "sha256": "a4f56758871de901d526ef89f5b7ceb764b68ed7e0017295cf57eb1348724ada"
     },
     "tools/check-claude-md.py": {
-      "bytes": 10493,
-      "sha256": "d86f02aae1dbcca8cda4bd13961e09fa731e40c555a271dba4dafc509851a522"
+      "bytes": 10982,
+      "sha256": "abd0abafe93e1fe1d6cc59973d2d066915d861af32b8a52a72b870833cbd5242"
     }
   }
 }
