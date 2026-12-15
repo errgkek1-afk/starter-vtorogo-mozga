@@ -1,6 +1,6 @@
 {
   "name": "starter-vtorogo-mozga",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "files": {
     "GIFT-LICENSE.md": {
       "bytes": 737,
@@ -12,31 +12,35 @@
     },
     "LICENSE.txt": {
       "bytes": 746,
-      "sha256": "f1004d59b9bb7ffc2b745850cefc64c72987aa38981867bd24d5b57e06687c63"
+      "sha256": "cdee4bb907adfd8d0c6b8cd9f2de57b94a3c08cf0be8069e479f92102d91e9f6"
     },
     "README.md": {
-      "bytes": 3830,
-      "sha256": "c499783b7f2ac604f4d670243fddc2191a6458887a76b5ce92ac23c4013759e4"
+      "bytes": 5900,
+      "sha256": "25737dc7567ed589ccf77033f99986489a4c94bb68d7bd347c5beaf4a08dd976"
     },
     "SKILL.md": {
-      "bytes": 31882,
-      "sha256": "67ebfe5f220181bfa4e46881867a80b8f24e33097c18cee78c3bc0c3d5043dd4"
+      "bytes": 34151,
+      "sha256": "480f6ce716d12513166eb5d56f1b79cf0569ca8e6d6fd63e6b0b39e211e28510"
     },
     "install-prompt.txt": {
       "bytes": 1389,
-      "sha256": "a8ac773538d909ce2cc9a70fd01a4cd10412d1143fae85bfdbe66b1def969150"
+      "sha256": "4a3e1badf410876915feb4b618a5d63212c9f6843a142117f155520a9eba9be9"
     },
     "install.py": {
-      "bytes": 4805,
-      "sha256": "23af54c19460b356b0f93f908582a42e2233c2c56769d6b44989f6dc3e3f95a4"
+      "bytes": 4877,
+      "sha256": "36ef5c176199a906f13f8993d20549702f39c0395df0c8e7ec24684f96aaca9c"
     },
     "package-status.json": {
       "bytes": 1581,
-      "sha256": "927bac48870ef0379c3b37b1476789e616a6e5ede08b69e11911a586aee24fc3"
+      "sha256": "40caa76c5d9a31109068a312fc680345b80082032e2d154024eb7ec846d03fd0"
     },
     "prompts/pohudenie.md": {
       "bytes": 1327,
       "sha256": "d7ba10c3b19de6f0e383decad9bb3cee079c03c6976566fc3f779cd601d69ad5"
+    },
+    "prompts/proekt.md": {
+      "bytes": 5078,
+      "sha256": "8e186a919b307d0876d54cb817e06de76f2756d90b399bc90579b89761f3e215"
     },
     "shablony/ai-clone.md": {
       "bytes": 1214,
@@ -55,20 +59,24 @@
       "sha256": "b9de6b3b207ab4aa75b111365e134516fd74e0f3e23b90a2ab73aeb1e5319c78"
     },
     "shablony/plan.md": {
-      "bytes": 1215,
-      "sha256": "ef9f9053f1d06192828952f86aa25254a5b26376076aae9952fe97be686676da"
+      "bytes": 1951,
+      "sha256": "2b61aa010e6d49cfe71546d6c538d522f4f52e2667f1f7cf4ec1b416491fe4fc"
     },
     "shablony/pravilo.md": {
       "bytes": 1230,
       "sha256": "e5c2e20120138bcf05ef546002b14ba3403e7c9ab48ae6d5f6dd14c16bfbd959"
     },
     "shablony/skelet.md": {
-      "bytes": 5171,
-      "sha256": "a4f56758871de901d526ef89f5b7ceb764b68ed7e0017295cf57eb1348724ada"
+      "bytes": 5736,
+      "sha256": "819c4cbaee05233b1a7de30b1db997f96aebc63ecf87bc9b37e264ca7b10bccc"
     },
     "tools/check-claude-md.py": {
       "bytes": 10982,
       "sha256": "abd0abafe93e1fe1d6cc59973d2d066915d861af32b8a52a72b870833cbd5242"
+    },
+    "tools/check-secrets.py": {
+      "bytes": 5678,
+      "sha256": "fe8e98eba82e56d14f43623d1776e77431a48a0b64e734e3419edb37aeb05786"
     }
   }
 }

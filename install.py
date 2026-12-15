@@ -8,6 +8,7 @@ import tempfile
 
 NAME = "starter-vtorogo-mozga"
 OLD = {
+    "ebe377a6aa2959b5595e45fe392ed234dbbf6a098028230dc4fce1d3fadc9007",
     "33c301aca3083efd8581a8a46ead7591a6b7da9b822682c3a22f6620aeafdcac",
     "aea5fc68410c5afca673e0c6f58c4c02d551e4fcd84b252b71456db238123c9c",
 }
@@ -40,8 +41,8 @@ def read_package(path, expected):
                         or "\\" in key or ":" in key):
                     raise SystemExit("Недопустимый путь, тип файла или повтор в архиве.")
                 files[key] = archive.extractfile(entry).read()
-    if check(files) != "1.2.0":
-        raise SystemExit("Нужен архив версии 1.2.0.")
+    if check(files) != "1.3.0":
+        raise SystemExit("Нужен архив версии 1.3.0.")
     return files
 
 
